@@ -37,6 +37,7 @@ int	main(int argc, char **argv)
 	act.sa_handler = ack_handler;
 	act.sa_flags = 0;
 	sigaction(SIGUSR1, &act, NULL);
+	sigaction(SIGUSR2, &act, NULL);
 	i = 0;
 	while (argv[2][i])
 		send_char(server_pid, argv[2][i++]);
@@ -63,6 +64,8 @@ static void	send_char(int pid, char c)
 
 static void	ack_handler(int sig)
 {
-	(void) sig;
-	g_ack = 1;
+	if (sig == SIGUSR1)
+		g_ack = 1;
+	else
+		exit(1);
 }

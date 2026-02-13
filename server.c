@@ -43,6 +43,7 @@ static void	signal_handler(int sig, siginfo_t *info, void *context)
 		if (((1 << 7) & c) == (1 << 7))
 		{
 			ft_printf("Error! Unicode character detected!");
+			kill(info->si_pid, SIGUSR2);
 			exit(1);
 		}
 		write(1, &c, 1);
