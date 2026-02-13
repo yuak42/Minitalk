@@ -2,9 +2,9 @@
 
 ## Mandatory Part
 
-![Mandatory](assets/gifs/minitalk_mandatory.gif)
+![Mandatory](assets/mp4/minitalk_mandatory.mp4)
 
 
 ## Bonus Part
 
-![Bonus](assets/gifs/minitalk_bonus.gif)
+![Bonus](assets/mp4/minitalk_bonus.mp4)
